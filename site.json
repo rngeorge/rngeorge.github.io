@@ -9,17 +9,18 @@
     {"label": "ORCID", "url": "https://orcid.org/0000-0002-7797-7683"},
     {"label": "INSPIRE-HEP", "url": "https://inspirehep.net/authors/1853385"}
   ],
-  "research": [
-    {
-      "title": "Improving searches for gravitational waves and searching for exotic objects",
-      "url": "https://repositories.lib.utexas.edu/items/a68dbb14-dd77-47ed-acd0-2cb2557baae7",
-      "meta": "PhD dissertation · The University of Texas at Austin · 2024",
-      "description": "Improved GstLAL search sensitivity via ranking statistics and neural-network parameter estimation, and developed data-quality methods (iDQ) and rapid template-bank generation for exotic compact objects, as a member of the LIGO Scientific Collaboration.",
-      "links": [
-        {"label": "Dissertation", "url": "https://repositories.lib.utexas.edu/items/a68dbb14-dd77-47ed-acd0-2cb2557baae7"},
-        {"label": "All publications (INSPIRE-HEP)", "url": "https://inspirehep.net/authors/1853385"}
-      ]
-    }
-  ],
+  "research": {
+    "intro": "My research sits at the intersection of physics and machine learning. Today I work on applied AI: large language models, retrieval-augmented generation, and autonomous agents, and on how to make these systems reliable enough for real scientific and engineering problems.\n\nDuring my PhD I worked on gravitational-wave astronomy as a member of the LIGO Scientific Collaboration. I focused on making searches for compact-binary mergers more sensitive, through better ranking statistics, neural-network parameter estimation, and data-quality methods, and on extending those searches to exotic compact objects.\n\nA complete, up-to-date list of my publications is on [INSPIRE-HEP](https://inspirehep.net/authors/1853385) and [ORCID](https://orcid.org/0000-0002-7797-7683).",
+    "papers": [
+      {
+        "title": "Improving searches for gravitational waves and searching for exotic objects",
+        "url": "https://repositories.lib.utexas.edu/items/a68dbb14-dd77-47ed-acd0-2cb2557baae7",
+        "meta": "PhD dissertation · The University of Texas at Austin · 2024",
+        "description": "Improved GstLAL search sensitivity via ranking statistics and neural-network parameter estimation, and developed data-quality methods (iDQ) and rapid template-bank generation for exotic compact objects, as a member of the LIGO Scientific Collaboration."
+      }
+    ],
+    "talks": []
+  },
+  "show_projects": false,
   "projects": []
 }

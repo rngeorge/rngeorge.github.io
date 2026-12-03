@@ -4,7 +4,7 @@ A lightweight research homepage: right-aligned profile photo, narrow text column
 
 ## Customize
 
-- `site.json`: name, bio, contact links, research and projects. Replace the example entries and generic links. Add a `url` field to an entry to make its title clickable; use `links` for papers, code, demos, etc.
+- `site.json`: name, bio, contact links. `research.intro` (Markdown) is the overview at the top of the Research page; `research.papers` and `research.talks` are listed below it (the first three papers also appear on the homepage). Give an entry a `url` to make its title link to the paper. Projects are hidden; set `show_projects` to `true` to bring back the Projects page.
 - `assets/profile.svg`: placeholder portrait. Put your photo (e.g. `profile.jpg`) in `assets/` and change the `photo` field in `site.json`.
 - `content/notes/`: one Markdown file per note. Name it `YYYY-MM-DD-short-title.md`; the first line must be `# Your title`. The five newest notes appear on the homepage.
 - `content/cv.md`: editable text CV. Alternatively, place your real PDF at `assets/cv.pdf` and it will be embedded on the CV page, with a download link. No PDF is included.
