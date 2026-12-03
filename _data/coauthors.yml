@@ -1,6 +1,0 @@
-# Map last names in your bibliography to first-name variants and an optional URL,
-# so jekyll-scholar can link co-authors on the publications page.
-# Example:
-# "smith":
-#   - firstname: ["Jane", "J."]
-#     url: https://example.com/jane-smith

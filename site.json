@@ -1,0 +1,25 @@
+{
+  "name": "Richard George",
+  "tagline": "AI Engineer & Physicist",
+  "bio": "I am an AI engineer at MITRE, where I architect AI solutions spanning large language models, retrieval-augmented generation, and autonomous agents. I have also worked across a range of scientific domains, including materials science, chemistry, and laser physics. I hold a PhD in physics from The University of Texas at Austin, where I was a member of the LIGO Scientific Collaboration; my dissertation improved the sensitivity of searches for gravitational waves and for exotic objects.",
+  "photo": "profile.jpg",
+  "links": [
+    {"label": "GitHub", "url": "https://github.com/rngeorge"},
+    {"label": "LinkedIn", "url": "https://www.linkedin.com/in/rngeorge"},
+    {"label": "ORCID", "url": "https://orcid.org/0000-0002-7797-7683"},
+    {"label": "INSPIRE-HEP", "url": "https://inspirehep.net/authors/1853385"}
+  ],
+  "research": [
+    {
+      "title": "Improving searches for gravitational waves and searching for exotic objects",
+      "url": "https://repositories.lib.utexas.edu/items/a68dbb14-dd77-47ed-acd0-2cb2557baae7",
+      "meta": "PhD dissertation · The University of Texas at Austin · 2024",
+      "description": "Improved GstLAL search sensitivity via ranking statistics and neural-network parameter estimation, and developed data-quality methods (iDQ) and rapid template-bank generation for exotic compact objects, as a member of the LIGO Scientific Collaboration.",
+      "links": [
+        {"label": "Dissertation", "url": "https://repositories.lib.utexas.edu/items/a68dbb14-dd77-47ed-acd0-2cb2557baae7"},
+        {"label": "All publications (INSPIRE-HEP)", "url": "https://inspirehep.net/authors/1853385"}
+      ]
+    }
+  ],
+  "projects": []
+}
